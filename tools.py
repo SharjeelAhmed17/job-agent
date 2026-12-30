@@ -30,7 +30,7 @@ def search_jobs(keyword: str) -> str:
     for j in jobs:
         level = ", ".join(j.get("seniority") or ["not stated"])
         lines.append(f"- {j['title']} at {j['companyName']} | level: {level} | {j['guid']}\n"
-                     f"  {(j.get('excerpt') or '')[:300]}")
+                     f"  {(j.get('excerpt') or '')[:3000]}")
     return "Jobs open to Pakistan, from himalayas.app:\n" + "\n".join(lines)
 
 
